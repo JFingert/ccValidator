@@ -1,0 +1,70 @@
+.validated-input-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.validated-input-container label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.validated-input {
+  padding: 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  font-family: inherit;
+}
+
+.validated-input:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.2);
+}
+
+.validated-input.error {
+  border-color: #f44336;
+  background-color: #ffebee;
+}
+
+.validated-input.error:focus {
+  box-shadow: 0 0 5px rgba(244, 67, 54, 0.2);
+}
+
+.error-message {
+  color: #f44336;
+  font-size: 0.875rem;
+  margin-top: 0.375rem;
+  display: block;
+}
+
+/* Selects should match the input appearance */
+.validated-input-container select.validated-input {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: white;
+}
+
+/* Small utility for the extra submit/success button in ValidatedInput */
+.success-indicator {
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.success-indicator[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: #f990b6;
+}

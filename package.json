@@ -1,0 +1,51 @@
+{
+  "name": "express-react-starter",
+  "version": "2.0.0",
+  "private": true,
+  "homepage": "https://jfingert.github.io/ccValidator",
+  "dependencies": {
+    "@testing-library/jest-dom": "^5.16.4",
+    "@testing-library/react": "^13.2.0",
+    "@testing-library/user-event": "^13.5.0",
+    "react": "^18.1.0",
+    "react-dom": "^18.1.0",
+    "react-scripts": "5.0.1",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start-dev": "PORT=3001 react-scripts start",
+    "server": "nodemon server/bin/www",
+    "build-dev": "react-scripts build && node copy.js",
+    "install-production": "npm install && npm install --prefix server",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "concurrently": "^7.1.0",
+    "gh-pages": "^6.3.0",
+    "nodemon": "^2.0.16"
+  },
+  "proxy": "http://localhost:3000"
+}
